@@ -82,6 +82,6 @@ MIT License
 
 ---
 
-*See the full project case study at [Zeteosec Portfolio](https://www.zeteosec.com/portfolio-archive/loot-public-ebs-snapshots/)*
+*See the full project case study at [Zeteosec Portfolio](https://www.zeteosec.com/portfolio-archive/automated-docker-app-deployment-to-aws-ec2-via-posix-bash-scripting/)*
 
 ---
